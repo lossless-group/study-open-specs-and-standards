@@ -133,6 +133,21 @@ What a reader should know first:
   in the spirit of the original 12-Factor App. Source content lives as
   Markdown files in `content/factor-XX-*.md`.
 
+#### [icm-architect](./icm-architect) — Interpretable Context Methodology (ICM)
+- **Repo:** https://github.com/RinDig/icm-architect
+- **Authors:** Van Clief & McDermott (method and paper,
+  [arXiv:2603.16021](https://arxiv.org/abs/2603.16021)); repo by RinDig
+- **License:** MIT
+- **Summary:** An agent skill that turns a process, or an existing folder,
+  into a workspace where the folder structure does the orchestration:
+  numbered folders carry order, a `CONTEXT.md` in each working folder states
+  its inputs, job, outputs and check, and a small `AGENTS.md` routes. Status
+  is whatever exists on disk. Read `SKILL.md` for the ten invariants and
+  `references/core.md` for the contract format.
+- **Why it's here:** It is the closest outside work to our own `context-v/`
+  convention, and it is written for non-developer work too. Added
+  2026-12-26, pinned at `8bc2f56` (2026-10-23).
+
 ### Markdown-as-protocol (file conventions for AI consumption)
 
 #### [llms-txt](./llms-txt) — `/llms.txt`

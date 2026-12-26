@@ -43,3 +43,6 @@
 [submodule "gsd-core"]
 	path = gsd-core
 	url = https://github.com/open-gsd/gsd-core.git
+[submodule "icm-architect"]
+	path = icm-architect
+	url = https://github.com/RinDig/icm-architect.git
